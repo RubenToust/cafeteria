@@ -12,16 +12,7 @@
 		integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
 
 	<style>
-        body {
-            background-image: url('https://www.sinaloa360.com/wp-content/uploads/2019/07/santuario-de-culiacan-1568x1045.jpg');
-            background-size: cover;
-            background-position: center;
-            background-repeat: no-repeat;
-            background-attachment: fixed;
-            min-height: 100vh;
-            margin: 0;
-            position: relative;
-        }
+
 
 	</style>
 </head>
@@ -55,9 +46,10 @@
 </nav>
 
 
-	<main>
-		@yield('contenido')
-	</main>
+	<div class="container mt-4">
+        @yield('titulo')
+        @yield('contenido')
+</div>
 
 	<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
 		integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM"
